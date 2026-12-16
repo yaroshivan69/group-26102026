@@ -7,4 +7,10 @@ authors = [
     { name = "Axel F", email = "Axel@gmail.com" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "boto3>=1.44.23",
+    "pwdlib[argon2]>=0.4.2",
+    "pyjwt>=2.15.1",
+    "python-dotenv>=1.2.4",
+    "redis>=8.2.0",
+]
